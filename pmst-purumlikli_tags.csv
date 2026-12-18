@@ -1,0 +1,3 @@
+tag_id,tag_column_name,comment,language_id
+dialect_var,variants_tag,form is from other dialect,purumlikli
+unspecified,variants_tag,form is not used in special contexts,purumlikli

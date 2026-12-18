@@ -1,0 +1,172 @@
+form_id,lexeme,cell,source_form,orth_form,analysed_orth_form,phon_form,analysed_phon_form,variants_tag,source,page,language_id
+purumlikli001,no_stem,1.sg,kei,kei,kei,k e i,k e i,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli002,no_stem,1.pl.excl,keini,keini,kei+ni,k e i n i,k e i + n i,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli003,no_stem,1.pl.incl,eini,eini,ei+ni,e i n i,e i + n i,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli004,no_stem,2.sg,nang,nang,nang,n a ŋ,n a ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli005,no_stem,2.pl,nangni,nangni,nang+ni,n a ŋ n i,n a ŋ + n i,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli006,no_stem,3.sg,ama,ama,ama,a m a,a m a,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli007,no_stem,3.pl,anmani,anmani,anma+ni,a n m a n i,a n m a + n i,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli008,se,1.sg.fut.aff,ka-se-sik,ka-Σ-sik,ka+Σ+sik,k a Σ s i k,k a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli009,se,1.pl.excl.fut.aff,kin-se-sik,kin-Σ-sik,ki+n+Σ+sik,k i n Σ s i k,k i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli010,se,1.pl.incl.fut.aff,ni-se-sik,ni-Σ-sik,ni+Σ+sik,n i Σ s i k,n i + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli011,mu,1.sg.2.sg.fut.aff,ka-na-mu-sik,ka-na-Σ-sik,ka+na+Σ+sik,k a n a Σ s i k,k a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli012,mu,1.sg.2.pl.fut.aff,ka-na-mu-sik,ka-na-Σ-sik,ka+na+Σ+sik,k a n a Σ s i k,k a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli013,mu,1.pl.excl.2.sg.fut.aff,ka-na-mu-sik,ka-na-Σ-sik,ka+na+Σ+sik,k a n a Σ s i k,k a + n a + Σ + s i k,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli014,mu,1.pl.excl.2.sg.fut.aff,kin-na-mu-sik,kin-na-Σ-sik,ki+n+na+Σ+sik,k i n n a Σ s i k,k i + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli015,mu,1.pl.excl.2.pl.fut.aff,ka-na-mu-sik,ka-na-Σ-sik,ka+na+Σ+sik,k a n a Σ s i k,k a + n a + Σ + s i k,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli016,mu,1.pl.excl.2.pl.fut.aff,kin-na-mu-sik,kin-na-Σ-sik,ki+n+na+Σ+sik,k i n n a Σ s i k,k i + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli017,mu,1.sg.3.sg.fut.aff,ka-mu-sik,ka-Σ-sik,ka+Σ+sik,k a Σ s i k,k a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli018,mu,1.sg.3.pl.fut.aff,ka-mu-sik,ka-Σ-sik,ka+Σ+sik,k a Σ s i k,k a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli019,mu,1.pl.excl.3.sg.fut.aff,kin-mu-sik,kin-Σ-sik,ki+n+Σ+sik,k i n Σ s i k,k i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli020,mu,1.pl.incl.3.sg.fut.aff,ni-mu-sik,ni-Σ-sik,ni+Σ+sik,n i Σ s i k,n i + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli021,mu,1.pl.excl.3.pl.fut.aff,kin-mu-sik,kin-Σ-sik,ki+n+Σ+sik,k i n Σ s i k,k i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli022,mu,1.pl.incl.3.pl.fut.aff,ni-mu-sik,ni-Σ-sik,ni+Σ+sik,n i Σ s i k,n i + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli023,se,2.sg.fut.aff,na-se-sik,na-Σ-sik,na+Σ+sik,n a Σ s i k,n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli024,se,2.pl.fut.aff,nin-se-sik,nin-Σ-sik,ni+n+Σ+sik,n i n Σ s i k,n i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli025,mu,2.sg.1.sg.fut.aff,na-na-mu-sik,na-na-Σ-sik,na+na+Σ+sik,n a n a Σ s i k,n a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli026,mu,2.sg.1.pl.excl.fut.aff,na-na-mu-sik,na-na-Σ-sik,na+na+Σ+sik,n a n a Σ s i k,n a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli027,mu,2.pl.1.sg.fut.aff,na-na-mu-sik,na-na-Σ-sik,na+na+Σ+sik,n a n a Σ s i k,n a + n a + Σ + s i k,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli028,mu,2.pl.1.sg.fut.aff,nin-na-mu-sik,nin-na-Σ-sik,ni+n+na+Σ+sik,n i n n a Σ s i k,n i + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli029,mu,2.pl.1.pl.excl.fut.aff,nin-na-mu-sik,nin-na-Σ-sik,ni+n+na+Σ+sik,n i n n a Σ s i k,n i + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli030,mu,2.pl.1.pl.excl.fut.aff,na-na-mu-sik,na-na-Σ-sik,na+na+Σ+sik,n a n a Σ s i k,n a + n a + Σ + s i k,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli031,mu,2.sg.3.sg.fut.aff,na-mu-sik,na-Σ-sik,na+Σ+sik,n a Σ s i k,n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli032,mu,2.sg.3.pl.fut.aff,na-mu-sik,na-Σ-sik,na+Σ+sik,n a Σ s i k,n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli033,mu,2.pl.3.sg.fut.aff,nin-mu-sik,nin-Σ-sik,ni+n+Σ+sik,n i n Σ s i k,n i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli034,mu,2.pl.3.pl.fut.aff,nin-mu-sik,nin-Σ-sik,ni+n+Σ+sik,n i n Σ s i k,n i + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli035,se,3.sg.fut.aff,a-se-sik,a-Σ-sik,a+Σ+sik,a Σ s i k,a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli036,se,3.pl.fut.aff,an-se-sik,an-Σ-sik,a+n+Σ+sik,a n Σ s i k,a + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli037,mu,3.sg.1.sg.fut.aff,a-na-mu-sik,a-na-Σ-sik,a+na+Σ+sik,a n a Σ s i k,a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli038,mu,3.sg.1.pl.excl.fut.aff,a-na-mu-sik,a-na-Σ-sik,a+na+Σ+sik,a n a Σ s i k,a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli039,mu,3.sg.1.pl.incl.fut.aff,a-na-mu-sik,a-na-Σ-sik,a+na+Σ+sik,a n a Σ s i k,a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli040,mu,3.pl.1.sg.fut.aff,an-na-mu-sik,an-na-Σ-sik,a+n+na+Σ+sik,a n n a Σ s i k,a + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli041,mu,3.pl.1.pl.excl.fut.aff,an-na-mu-sik,an-na-Σ-sik,a+n+na+Σ+sik,a n n a Σ s i k,a + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli042,mu,3.pl.1.pl.incl.fut.aff,an-na-mu-sik,an-na-Σ-sik,a+n+na+Σ+sik,a n n a Σ s i k,a + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli043,mu,3.sg.2.sg.fut.aff,a-na-mu-sik,a-na-Σ-sik,a+na+Σ+sik,a n a Σ s i k,a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli044,mu,3.sg.2.pl.fut.aff,a-na-mu-sik,a-na-Σ-sik,a+na+Σ+sik,a n a Σ s i k,a + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli045,mu,3.pl.2.sg.fut.aff,an-na-mu-sik,an-na-Σ-sik,a+n+na+Σ+sik,a n n a Σ s i k,a + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli046,mu,3.pl.2.pl.fut.aff,an-na-mu-sik,an-na-Σ-sik,a+n+na+Σ+sik,a n n a Σ s i k,a + n + n a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli047,mu,3.sg.3.sg.fut.aff,a-mu-sik,a-Σ-sik,a+Σ+sik,a Σ s i k,a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli048,mu,3.sg.3.pl.fut.aff,a-mu-sik,a-Σ-sik,a+Σ+sik,a Σ s i k,a + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli049,mu,3.pl.3.sg.fut.aff,an-mu-sik,an-Σ-sik,a+n+Σ+sik,a n Σ s i k,a + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli050,mu,3.pl.3.pl.fut.aff,an-mu-sik,an-Σ-sik,a+n+Σ+sik,a n Σ s i k,a + n + Σ + s i k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli051,se,1.sg.fut.neg,se-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli052,se,1.pl.excl.fut.neg,se-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli053,se,1.pl.incl.fut.neg,se-no-min,Σ-no-min,Σ+no+min,Σ n o m i n,Σ + n o + m i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli054,mu,1.sg.2.sg.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli055,mu,1.sg.2.pl.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli056,mu,1.sg.3.pl.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli057,mu,1.pl.excl.2.sg.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli058,mu,1.pl.excl.2.pl.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli059,mu,1.sg.3.sg.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli060,mu,1.pl.excl.3.sg.fut.neg,mu-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli061,mu,1.pl.incl.3.sg.fut.neg,mu-no-min,Σ-no-min,Σ+no+min,Σ n o m i n,Σ + n o + m i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli062,mu,1.pl.excl.3.pl.fut.neg,mu-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli063,mu,1.pl.incl.3.pl.fut.neg,mu-no-min,Σ-no-min,Σ+no+min,Σ n o m i n,Σ + n o + m i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli064,se,2.sg.fut.neg,se-no-tin,Σ-no-tin,Σ+no+tin,Σ n o t i n,Σ + n o + t i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli065,se,2.pl.fut.neg,se-no-tun,Σ-no-tun,Σ+no+tun,Σ n o t u n,Σ + n o + t u n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli066,mu,2.sg.1.sg.fut.neg,na-mu-no-tin,na-Σ-no-tin,na+Σ+no+tin,n a Σ n o t i n,n a + Σ + n o + t i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli067,mu,2.sg.1.pl.excl.fut.neg,na-mu-no-tin,na-Σ-no-tin,na+Σ+no+tin,n a Σ n o t i n,n a + Σ + n o + t i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli068,mu,2.pl.1.sg.fut.neg,na-mu-no-tun,na-Σ-no-tun,na+Σ+no+tun,n a Σ n o t u n,n a + Σ + n o + t u n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli069,mu,2.pl.1.pl.excl.fut.neg,na-mu-no-tun,na-Σ-no-tun,na+Σ+no+tun,n a Σ n o t u n,n a + Σ + n o + t u n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli070,mu,2.sg.3.sg.fut.neg,mu-no-tin,Σ-no-tin,Σ+no+tin,Σ n o t i n,Σ + n o + t i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli071,mu,2.sg.3.pl.fut.neg,mu-no-tin,Σ-no-tin,Σ+no+tin,Σ n o t i n,Σ + n o + t i n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli072,mu,2.pl.3.sg.fut.neg,mu-no-tun,Σ-no-tun,Σ+no+tun,Σ n o t u n,Σ + n o + t u n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli073,mu,2.pl.3.pl.fut.neg,mu-no-tun,Σ-no-tun,Σ+no+tun,Σ n o t u n,Σ + n o + t u n,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli074,se,3.sg.fut.neg,se-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli075,se,3.pl.fut.neg,se-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli076,mu,3.sg.1.sg.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli077,mu,3.sg.1.pl.excl.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli078,mu,3.sg.1.pl.incl.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli079,mu,3.pl.1.sg.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli080,mu,3.pl.1.pl.excl.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli081,mu,3.pl.1.pl.incl.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli082,mu,3.sg.2.sg.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli083,mu,3.sg.2.pl.fut.neg,na-mu-no-ning,na-Σ-no-ning,na+Σ+no+ning,n a Σ n o n i ŋ,n a + Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli084,mu,3.pl.2.sg.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli085,mu,3.pl.2.pl.fut.neg,na-mu-no-nung,na-Σ-no-nung,na+Σ+no+nung,n a Σ n o n u ŋ,n a + Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli086,mu,3.sg.3.sg.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli087,mu,3.sg.3.pl.fut.neg,mu-no-ning,Σ-no-ning,Σ+no+ning,Σ n o n i ŋ,Σ + n o + n i ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli088,mu,3.pl.3.sg.fut.neg,mu-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli089,mu,3.pl.3.pl.fut.neg,mu-no-nung,Σ-no-nung,Σ+no+nung,Σ n o n u ŋ,Σ + n o + n u ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli090,se,1.sg.nfut.aff,ka-se,ka-Σ,ka+Σ,k a Σ,k a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli091,se,1.pl.excl.nfut.aff,kin-se,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli092,se,1.pl.incl.nfut.aff,ni-se,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli093,mu,1.sg.2.sg.nfut.aff,ka-na-mu,ka-na-Σ,ka+na+Σ,k a n a Σ,k a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli094,mu,1.sg.2.pl.nfut.aff,ka-na-mu,ka-na-Σ,ka+na+Σ,k a n a Σ,k a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli095,mu,1.pl.excl.2.sg.nfut.aff,ka-na-mu,ka-na-Σ,ka+na+Σ,k a n a Σ,k a + n a + Σ,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli096,mu,1.pl.excl.2.sg.nfut.aff,kin-na-mu,kin-na-Σ,ki+n+na+Σ,k i n n a Σ,k i + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli097,mu,1.pl.excl.2.pl.nfut.aff,ka-na-mu,ka-na-Σ,ka+na+Σ,k a n a Σ,k a + n a + Σ,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli098,mu,1.pl.excl.2.pl.nfut.aff,kin-na-mu,kin-na-Σ,ki+n+na+Σ,k i n n a Σ,k i + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli099,mu,1.sg.3.sg.nfut.aff,ka-mu,ka-Σ,ka+Σ,k a Σ,k a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli100,mu,1.sg.3.pl.nfut.aff,ka-mu,ka-Σ,ka+Σ,k a Σ,k a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli101,mu,1.pl.excl.3.sg.nfut.aff,kin-mu,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli102,mu,1.pl.incl.3.sg.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli103,mu,1.pl.excl.3.pl.nfut.aff,kin-mu,kin-Σ,ki+n+Σ,k i n Σ,k i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli104,mu,1.pl.incl.3.pl.nfut.aff,ni-mu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli105,se,2.sg.nfut.aff,na-se,na-Σ,na+Σ,n a Σ,n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli106,se,2.pl.nfut.aff,nin-se,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli107,mu,2.sg.1.sg.nfut.aff,na-na-mu,na-na-Σ,na+na+Σ,n a n a Σ,n a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli108,mu,2.sg.1.pl.excl.nfut.aff,na-na-mu,na-na-Σ,na+na+Σ,n a n a Σ,n a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli109,mu,2.pl.1.sg.nfut.aff,na-na-mu,na-na-Σ,na+na+Σ,n a n a Σ,n a + n a + Σ,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli110,mu,2.pl.1.sg.nfut.aff,nin-na-mu,nin-na-Σ,ni+n+na+Σ,n i n n a Σ,n i + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli111,mu,2.pl.1.pl.excl.nfut.aff,na-na-mu,na-na-Σ,na+na+Σ,n a n a Σ,n a + n a + Σ,dialect_var,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli112,mu,2.pl.1.pl.excl.nfut.aff,nin-na-mu,nin-na-Σ,ni+n+na+Σ,n i n n a Σ,n i + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli113,mu,2.sg.3.sg.nfut.aff,na-mu,na-Σ,na+Σ,n a Σ,n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli114,mu,2.sg.3.pl.nfut.aff,na-mu,na-Σ,na+Σ,n a Σ,n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli115,mu,2.pl.3.sg.nfut.aff,nin-mu,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli116,mu,2.pl.3.pl.nfut.aff,nin-mu,nin-Σ,ni+n+Σ,n i n Σ,n i + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli117,se,3.sg.nfut.aff,a-se,a-Σ,a+Σ,a Σ,a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli118,se,3.pl.nfut.aff,an-se,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli119,mu,3.sg.1.sg.nfut.aff,a-na-mu,a-na-Σ,a+na+Σ,a n a Σ,a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli120,mu,3.sg.1.pl.excl.nfut.aff,a-na-mu,a-na-Σ,a+na+Σ,a n a Σ,a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli121,mu,3.sg.1.pl.incl.nfut.aff,a-na-mu,a-na-Σ,a+na+Σ,a n a Σ,a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli122,mu,3.pl.1.sg.nfut.aff,an-na-mu,an-na-Σ,a+n+na+Σ,a n n a Σ,a + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli123,mu,3.pl.1.pl.excl.nfut.aff,an-na-mu,an-na-Σ,a+n+na+Σ,a n n a Σ,a + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli124,mu,3.pl.1.pl.incl.nfut.aff,an-na-mu,an-na-Σ,a+n+na+Σ,a n n a Σ,a + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli125,mu,3.sg.2.sg.nfut.aff,a-na-mu,a-na-Σ,a+na+Σ,a n a Σ,a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli126,mu,3.sg.2.pl.nfut.aff,a-na-mu,a-na-Σ,a+na+Σ,a n a Σ,a + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli127,mu,3.pl.2.sg.nfut.aff,an-na-mu,an-na-Σ,a+n+na+Σ,a n n a Σ,a + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli128,mu,3.pl.2.pl.nfut.aff,an-na-mu,an-na-Σ,a+n+na+Σ,a n n a Σ,a + n + n a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli129,mu,3.sg.3.sg.nfut.aff,a-mu,a-Σ,a+Σ,a Σ,a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli130,mu,3.sg.3.pl.nfut.aff,a-mu,a-Σ,a+Σ,a Σ,a + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli131,mu,3.pl.3.sg.nfut.aff,an-mu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli132,mu,3.pl.3.pl.nfut.aff,an-mu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli133,se,1.sg.nfut.neg,se-mang,Σ-mang,Σ+ma+ng,Σ m a ŋ,Σ + m a + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli134,se,1.pl.excl.nfut.neg,se-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli135,se,1.pl.incl.nfut.neg,se-mak-me,Σ-mak-me,Σ+mak+me,Σ m a k m e,Σ + m a k + m e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli136,mu,1.sg.2.sg.nfut.neg,na-mu-mang,na-Σ-mang,na+Σ+ma+ng,n a Σ m a ŋ,n a + Σ + m a + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli137,mu,1.sg.2.pl.nfut.neg,na-mu-mang,na-Σ-mang,na+Σ+ma+ng,n a Σ m a ŋ,n a + Σ + m a + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli138,mu,1.pl.excl.2.sg.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli139,mu,1.pl.excl.2.pl.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli140,mu,1.sg.3.sg.nfut.neg,mu-mang,Σ-mang,Σ+ma+ng,Σ m a ŋ,Σ + m a + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli141,mu,1.sg.3.pl.nfut.neg,mu-mang,Σ-mang,Σ+ma+ng,Σ m a ŋ,Σ + m a + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli142,mu,1.pl.excl.3.sg.nfut.neg,mu-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli143,mu,1.pl.incl.3.sg.nfut.neg,mu-mak-me,Σ-mak-me,Σ+mak+me,Σ m a k m e,Σ + m a k + m e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli144,mu,1.pl.excl.3.pl.nfut.neg,mu-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli145,mu,1.pl.incl.3.pl.nfut.neg,mu-mak-me,Σ-mak-me,Σ+mak+me,Σ m a k m e,Σ + m a k + m e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli146,se,2.sg.nfut.neg,se-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli147,se,2.pl.nfut.neg,se-mak-chu,Σ-mak-chu,Σ+mak+ch+u,Σ m a k tʃ u,Σ + m a k + tʃ + u,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli148,mu,2.sg.1.sg.nfut.neg,na-mu-mak-che,na-Σ-mak-che,na+Σ+mak+che,n a Σ m a k tʃ e,n a + Σ + m a k + tʃ e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli149,mu,2.sg.1.pl.excl.nfut.neg,na-mu-mak-che,na-Σ-mak-che,na+Σ+mak+che,n a Σ m a k tʃ e,n a + Σ + m a k + tʃ e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli150,mu,2.pl.1.sg.nfut.neg,na-mu-mak-chu,na-Σ-mak-chu,na+Σ+mak+ch+u,n a Σ m a k tʃ u,n a + Σ + m a k + tʃ + u,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli151,mu,2.pl.1.pl.excl.nfut.neg,na-mu-mak-chu,na-Σ-mak-chu,na+Σ+mak+ch+u,n a Σ m a k tʃ u,n a + Σ + m a k + tʃ + u,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli152,mu,2.sg.3.sg.nfut.neg,mu-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli153,mu,2.sg.3.pl.nfut.neg,mu-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli154,mu,2.pl.3.sg.nfut.neg,mu-mak-chu,Σ-mak-chu,Σ+mak+ch+u,Σ m a k tʃ u,Σ + m a k + tʃ + u,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli155,mu,2.pl.3.pl.nfut.neg,mu-mak-chu,Σ-mak-chu,Σ+mak+ch+u,Σ m a k tʃ u,Σ + m a k + tʃ + u,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli156,se,3.sg.nfut.neg,se-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli157,se,3.pl.nfut.neg,se-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli158,mu,3.sg.1.sg.nfut.neg,na-mu-mak,na-Σ-mak,na+Σ+mak,n a Σ m a k,n a + Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli159,mu,3.sg.1.pl.excl.nfut.neg,na-mu-mak,na-Σ-mak,na+Σ+mak,n a Σ m a k,n a + Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli160,mu,3.sg.1.pl.incl.nfut.neg,na-mu-mak,na-Σ-mak,na+Σ+mak,n a Σ m a k,n a + Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli161,mu,3.pl.1.sg.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli162,mu,3.pl.1.pl.excl.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli163,mu,3.pl.1.pl.incl.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli164,mu,3.sg.2.sg.nfut.neg,na-mu-mak,na-Σ-mak,na+Σ+mak,n a Σ m a k,n a + Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli165,mu,3.sg.2.pl.nfut.neg,na-mu-mak,na-Σ-mak,na+Σ+mak,n a Σ m a k,n a + Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli166,mu,3.pl.2.sg.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli167,mu,3.pl.2.pl.nfut.neg,na-mu-mung,na-Σ-mung,na+Σ+m+u+ng,n a Σ m u ŋ,n a + Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli168,mu,3.sg.3.sg.nfut.neg,mu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli169,mu,3.sg.3.pl.nfut.neg,mu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli170,mu,3.pl.3.sg.nfut.neg,mu-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
+purumlikli171,mu,3.pl.3.pl.nfut.neg,mu-mung,Σ-mung,Σ+m+u+ng,Σ m u ŋ,Σ + m + u + ŋ,unspecified,Kanshouwa2026PurumLikli,nopage,purumlikli
